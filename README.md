@@ -1,9 +1,9 @@
-<table>
+<table width="100%">
   <tr>
     <td width="180" align="center" valign="middle">
-      <img src="./assets/logo.jpg" alt="Nadeko Recovery" width="140" />
+      <img src="./assets/logo.jpg" alt="Nadeko Recovery" width="150" />
     </td>
-    <td valign="middle">
+    <td width="100%" valign="middle">
       <h2>Nadeko Recovery</h2>
       <p>
         Basically orangefox
