@@ -8,10 +8,6 @@
       <p>
         Basically orangefox
       </p>
-      <p>
-      </p>
-      <p>
-      </p>
     </td>
   </tr>
 </table>
